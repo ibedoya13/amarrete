@@ -36,7 +36,7 @@
     "npm-check-updates": "23.1.1",
     "prettier": "^3.10.1",
     "prettier-plugin-astro": "^1.1.2",
-    "typescript": "^6.0.3",
+    "typescript": "^7.0.2",
     "wrangler": "^4.169.0"
   },
   "allowScripts": {
