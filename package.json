@@ -15,7 +15,7 @@
     "format": "prettier --write .",
     "format:check": "prettier --check .",
     "deploy": "npm run build && wrangler deploy --config dist/server/wrangler.json",
-    "pdf": "for f in static/curriculum-ldbr-*.md; do npx md-to-pdf \"$f\"; done",
+    "pdf": "for f in static/curriculum-ldbr-*.md; do md-to-pdf \"$f\"; done",
     "upload:cv": "./scripts/upload-cv.sh",
     "cv": "npm run pdf && npm run upload:cv"
   },
@@ -28,6 +28,7 @@
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
     "@types/node": "^26.6.6",
+    "md-to-pdf": "5.2.5",
     "prettier": "^3.9.10",
     "prettier-plugin-astro": "^1.1.2",
     "typescript": "^6.0.3",
@@ -39,6 +40,7 @@
     "sharp@0.35.3": true,
     "esbuild@0.28.2": true,
     "workerd@1.20261101.1": true,
-    "workerd@1.20261104.1": true
+    "workerd@1.20261104.1": true,
+    "puppeteer@25.19.0": true
   }
 }
