@@ -1,0 +1,4 @@
+{
+  "reject": ["typescript"],
+  "packageManager": "npm"
+}
