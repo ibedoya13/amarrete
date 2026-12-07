@@ -24,7 +24,7 @@
     "verify": "npm run format:check && npm run check && npm run build"
   },
   "dependencies": {
-    "@astrojs/cloudflare": "^14.4.9",
+    "@astrojs/cloudflare": "^14.4.10",
     "@webtui/css": "^0.1.10",
     "@webtui/theme-catppuccin": "^0.0.5",
     "astro": "^7.4.13"
