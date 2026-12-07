@@ -34,7 +34,7 @@
     "@types/node": "^26.6.11",
     "md-to-pdf": "5.2.5",
     "npm-check-updates": "23.1.1",
-    "prettier": "^3.10.1",
+    "prettier": "^3.10.2",
     "prettier-plugin-astro": "^1.1.2",
     "typescript": "^6.0.3",
     "wrangler": "^4.169.0"
